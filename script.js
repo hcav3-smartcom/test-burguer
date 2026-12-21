@@ -16,7 +16,7 @@ function showAll(productsArray) {
          <li>
              <img src="${product.src}" alt="${product.name}">
              <p>${product.name}</p>
-             <p class="item-price">R$ ${formatCurrency(product.price)}</p>
+             <p class="item-price">${formatCurrency(product.price)}</p>
         </li>`
 
     })
@@ -38,7 +38,7 @@ function sumAll() {
     const totalValue = menuOptions.reduce((acc, curr) => acc + curr.price, 0)
 
      list.innerHTML =   `<li>
-            <p>O valor total é de: R$ ${formatCurrency(totalValue)}</p>
+            <p>O valor total é de: ${formatCurrency(totalValue)}</p>
         </li>`
 }
 
