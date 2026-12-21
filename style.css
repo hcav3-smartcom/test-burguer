@@ -60,3 +60,24 @@ p{
    font-weight: bold;
    color: #FFB800;
 }
+
+/* Responsividade: tablets e celulares */
+@media (max-width: 700px) {
+    .container-buttons {
+        flex-wrap: wrap;
+        gap: 10px;
+        padding: 0 16px;
+    }
+
+    ul {
+        grid-template-columns: repeat(2, minmax(0, 200px));
+        gap: 12px;
+        padding: 0 16px 30px;
+    }
+
+    img {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 1 / 1;
+    }
+}
